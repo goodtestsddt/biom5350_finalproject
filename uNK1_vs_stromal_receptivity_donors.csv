@@ -1,0 +1,5 @@
+"sample_prefix","condition","uNK1_count","uNK1_Tolerance","uNK1_Cytotoxic","uNK1_Balance","Stromal_count","Stromal_Receptivity"
+"C1","Control",4,-0.131,0.303,-0.434,2218,-0.133742396710749
+"C2","Control",692,0.057,0.204,-0.146,23,0.148788958508633
+"E1","Experiment",99,-0.012,0.62,-0.632,6102,0.514306465690441
+"E2","Experiment",88,0.019,0.461,-0.442,80,0.381631920373469

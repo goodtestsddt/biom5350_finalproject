@@ -1,0 +1,5 @@
+rawdata/
+metadata/
+*.rds
+*.h5ad
+
